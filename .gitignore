@@ -1,26 +1,60 @@
-# Logs
+# 🔹 Dependências
+
+node_modules/
+
+# 🔹 Build do React / Vite
+
+dist/
+
+# 🔹 Build do Electron
+
+dist_electron/
+win-unpacked/
+
+# 🔹 Arquivos gerados pelo Electron Builder
+
+*.exe
+*.blockmap
+latest.yml
+builder-debug.yml
+builder-effective-config.yaml
+
+# 🔹 Logs
+
 logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# 🔹 Arquivos de ambiente
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+.env
+.env.*
+!.env.example
+
+# 🔹 Sistema operacional
+
 .DS_Store
+Thumbs.db
+
+# 🔹 IDE / Editor
+
+.vscode/
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
 
-out/
+# 🔹 Cache
+
+.cache/
+*.tsbuildinfo
+
+# 🔹 Outros
+
+coverage/
+tmp/
+temp/
